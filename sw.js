@@ -1,5 +1,5 @@
 // Rede primeiro, com limite de tempo; sem sinal na academia, abre a cópia salva.
-const CACHE = 'triade-v7';
+const CACHE = 'triade-v8';
 const FILES = [
   './', 'index.html', 'styles.css', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png',
   'src/app.js', 'src/activities.js', 'src/art.js', 'src/cloud.js', 'src/dom.js', 'src/format.js', 'src/hc.js',

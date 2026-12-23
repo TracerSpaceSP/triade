@@ -1,5 +1,4 @@
--- Tríade: treinos, check-ins semanais e avaliações do Muse.
--- Projeto compartilhado: tudo daqui começa com public.triade_.
+-- Tríade: treinos, check-ins semanais e avaliações do Muse. Tudo começa com public.triade_.
 
 -- Registros vindos do Health Connect. Só a Edge Function grava; o dono só lê.
 create table public.triade_records (

@@ -1,5 +1,5 @@
 // Instruções que a pessoa cola no Muse. O formato aceito está em supabase/migrations (triade_plan_errors).
-export const MUSE_PROMPT = `Você é meu avaliador de treino. Crie uma tarefa recorrente: todo dia às 8h, verifique no Supabase, projeto "Person DataBase", se há check-in meu para avaliar. Se já existir uma tarefa sua para isso, substitua por esta.
+export const MUSE_PROMPT = `Você é meu avaliador de treino. Crie uma tarefa recorrente: todo dia às 8h, verifique no Supabase, projeto "GYM" (pmbjqwfriqrgpvvbrtyn), se há check-in meu para avaliar. Se já existir uma tarefa sua para isso, substitua por esta.
 
 1. Leia o contexto executando só isto:
    select public.triade_muse_context();

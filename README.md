@@ -53,8 +53,7 @@ Referência: [Crypto home page collection](https://dribbble.com/shots/26847894-C
 
 ## Banco
 
-Projeto compartilhado "Person DataBase" (`scmqntgxetacfnyqgwbr`). Tudo do Tríade começa com `public.triade_`;
-nada fora disso deve ser tocado. As três migrations desta pasta já estão aplicadas.
+Projeto Supabase "GYM" (`pmbjqwfriqrgpvvbrtyn`), só do Tríade. As quatro migrations desta pasta já estão aplicadas.
 
 | Objeto | Quem grava | Quem lê |
 |---|---|---|
@@ -78,15 +77,15 @@ nada fora disso deve ser tocado. As três migrations desta pasta já estão apli
 Todo push na `main` roda os testes. Com o repositório público e Settings > Pages > Source em **GitHub Actions**, o
 mesmo push publica o app; a planilha não vai junto.
 
-1. Em Authentication, criar seu usuário e copiar o UID.
+1. Em Authentication, criar seu usuário e copiar o UID. Depois, desligar "Allow new users to sign up".
 2. No Tríade do computador, em Ajustes, preencher o perfil e entrar com a URL do projeto, a chave **publishable**,
    e-mail e senha. Isso envia o treino. Depois, entrar igual no celular.
-3. Colar as instruções no Muse (Ajustes > Muse).
+3. Dar ao Muse acesso ao projeto GYM e colar as instruções (Ajustes > Muse).
 4. Para o Samsung Health: publicar a função `triade-ingest` com `verify_jwt = false` e cadastrar os secrets
    `TRIADE_INGEST_KEY` (texto aleatório longo) e `TRIADE_USER_ID` (o UID). `TRIADE_TIMEZONE` é opcional.
 5. No celular, em Samsung Health > Configurações > Health Connect, permitir a gravação dos dados.
 6. No HC Webhook, criar um webhook:
-   - URL: `https://scmqntgxetacfnyqgwbr.supabase.co/functions/v1/triade-ingest`
+   - URL: `https://pmbjqwfriqrgpvvbrtyn.supabase.co/functions/v1/triade-ingest`
    - Cabeçalho: `x-api-key` com o valor de `TRIADE_INGEST_KEY`
    - Tipos: passos, calorias totais, sono, exercício, peso e, se houver, mindfulness
    - Intervalo: 60 minutos
