@@ -1,0 +1,7 @@
+node_modules/
+.env
+.env.*
+# Backups exportados pelo app contêm dados de saúde
+triade-backup-*.json
+# Planilha de um programa pago: fica só no computador e no Supabase
+treino.json

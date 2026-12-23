@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://*.supabase.co; img-src 'self' data:; object-src 'none'; base-uri 'none'; form-action 'self'">
+  <title>Tríade</title>
+  <meta name="description" content="Treino do dia, passos, cardio e calorias.">
+  <meta name="robots" content="noindex">
+  <meta name="theme-color" content="#f5eee0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#000000" media="(prefers-color-scheme: dark)">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="styles.css">
+  <script type="module" src="src/app.js"></script>
+</head>
+<body>
+  <svg class="defs" aria-hidden="true">
+    <linearGradient id="glow" x1="0" y1="0" x2="1" y2="0.6"><stop/><stop offset="1"/></linearGradient>
+  </svg>
+  <main></main>
+  <div class="dock">
+    <button type="button" id="log-button" class="primary">Registrar treino</button>
+    <nav aria-label="Principal">
+      <a href="#today">Hoje</a>
+      <a href="#history">Histórico</a>
+      <a href="#body">Corpo</a>
+      <a href="#settings">Ajustes</a>
+    </nav>
+  </div>
+  <dialog id="log" aria-label="Registrar treino"></dialog>
+  <dialog id="checkin" aria-label="Check-in da semana"></dialog>
+  <div id="toast" role="status" popover="manual"></div>
+  <noscript>O Tríade precisa de JavaScript para funcionar.</noscript>
+</body>
+</html>

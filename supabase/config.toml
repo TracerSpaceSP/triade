@@ -1,0 +1,3 @@
+# Chamada pelo HC Webhook, que não envia JWT: a função confere o cabeçalho x-api-key.
+[functions.triade-ingest]
+verify_jwt = false
